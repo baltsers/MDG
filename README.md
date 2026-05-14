@@ -1,19 +1,26 @@
 # MDG
 
-Project artifact for:
-
 **Method-Level Program Dependence Abstraction and Its Application to Impact Analysis**
 
-- Original artifact URL: <http://chapering.github.io/projects/mdg/>
-- Imported via `pubs2github` from the publications page
-- Downloader: `page` — Downloaded 3 asset(s) linked from project page
+| | |
+|---|---|
+| Original artifact | <http://chapering.github.io/projects/mdg/> |
+| Imported from | the publications page |
+| Tool | `pubs2github` |
 
 
-## Other papers using the same artifact
+## Other papers sharing this artifact
 
 - Abstracting Program Dependencies using the Method Dependence Graph
 
-This repository was created automatically. The contents under this
-directory mirror what was downloaded from the original artifact link
-above; refer to that source for the authoritative version, licensing,
-and any updates.
+---
+
+## Contents
+
+The artifact contains 3 file(s).
+
+```
+├── DUA-forensics.jar
+├── libs.jar
+└── MDG.jar
+```
