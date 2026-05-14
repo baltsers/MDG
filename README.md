@@ -6,7 +6,7 @@ Project artifact for:
 
 - Original artifact URL: <http://chapering.github.io/projects/mdg/>
 - Imported via `pubs2github` from the publications page
-- Downloader: `page` — Downloaded 4 asset(s) linked from project page
+- Downloader: `page` — Downloaded 3 asset(s) linked from project page
 
 
 ## Other papers using the same artifact
